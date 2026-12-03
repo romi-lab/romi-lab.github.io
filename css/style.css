@@ -171,6 +171,10 @@ a {
 .card{
 	border: 3px solid #F3F3F3;
 }
+.course-card-cover{
+	aspect-ratio: 604 / 455;
+	object-fit: cover;
+}
 .card_wrapper{
 	margin-bottom: 3%;
 	position: relative;
